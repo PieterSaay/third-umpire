@@ -1,4 +1,4 @@
-# Third Umpire (repo: IA-tool-builder)
+# Third Umpire
 
 Cricket rules assistant. Pick a ruleset, ask a question or describe a scenario, and get an answer with the Law it comes from. Works offline.
 
