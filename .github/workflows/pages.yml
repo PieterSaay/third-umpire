@@ -3,7 +3,7 @@ name: Deploy static demo to GitHub Pages
 on:
   push:
     branches:
-      - claude/ai-subscription-product-design-6ad9r5
+      - main
   workflow_dispatch:
 
 permissions:

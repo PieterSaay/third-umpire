@@ -20,7 +20,7 @@ Cricket rules assistant. Pick a ruleset, ask a question or describe a scenario, 
 - Before testing `POST /api/content` by hand, point `THIRD_UMPIRE_DATA_DIR` at a copy of the data. Otherwise it changes the committed JSON files.
 
 ## Deployment
-A push to `claude/ai-subscription-product-design-6ad9r5` publishes the static demo to GitHub Pages. There is no `main` branch.
+A push to `main` publishes the static demo to GitHub Pages.
 
 ## Gotchas
 - `POST /api/content` and `/admin.html` have no login. Use them for demos only.
